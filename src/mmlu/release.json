@@ -1,0 +1,17 @@
+{
+  "version": "mmlu-v0.1.0",
+  "harbor_version": "0.27.0",
+  "split": "test",
+  "task_count": 14042,
+  "subject_count": 57,
+  "oracle_passed": 14042,
+  "verifier_controls": 236,
+  "frozen_converter_commit": "f9a9dc99ded7bd52b42d9851915291a9c7723eca",
+  "frozen_manifest_sha256": "a925d9cb8213523431997cb1108c811b49b45fa70a43eaa704806c63be092cf1",
+  "github_tag": "mmlu-v0.1.0",
+  "hugging_face": {
+    "repo": "steinwang/mmlu-harbor",
+    "tag": "mmlu-v0.1.0"
+  },
+  "upstream_adapter_draft": "https://github.com/harbor-framework/adapters/pull/163"
+}
