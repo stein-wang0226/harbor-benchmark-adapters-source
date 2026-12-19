@@ -1,5 +1,7 @@
 # MMLU → Harbor Adapter
 
+[Reproduce the paired results](REPRODUCE.md) · `mmlu-answer-replay@0.1.0` · [Evidence snapshot](https://github.com/stein-wang0226/harbor-benchmark-adapters-source/tree/parity-20261219/src/mmlu)
+
 ## Overview
 
 This adapter converts the original English [MMLU](https://arxiv.org/abs/2009.03300) test split into one native Harbor task per question: 14,042 questions across 57 subjects. It preserves the question, four choices, and choice order. The [official MMMLU adapter](https://github.com/harbor-framework/adapters/blob/main/src/mmmlu/README.md) is the structural reference; this adapter targets English MMLU and uses a file submission protocol.
@@ -82,9 +84,9 @@ The original [MMLU evaluator](https://github.com/hendrycks/test/blob/4450500f923
 
 | Agent | Model | Metric | Number of Runs | Dataset Size | Original Performance | Harbor Performance |
 | --- | --- | --- | ---: | ---: | --- | --- |
-| Single-turn chat with Harbor answer replay | `gpt-4.1-mini-2025-04-14` | Accuracy | 3 | 554 paired tasks in all rounds | 77.56% ± 0.32 pp | 78.28% ± 0.42 pp |
+| Single-turn chat with Harbor answer replay | `gpt-4.1-mini-2025-04-14` | Accuracy | 3 | 570 paired tasks per round | 77.84% ± 0.31 pp | 78.54% ± 0.41 pp |
 
-The 570-task panel takes the first ten IDs per subject ordered by SHA-256 of `mmlu-parity-panel-v1/<task ID>`. Rounds scored 559, 570, and 565 pairs. The table uses the 554 tasks common to all three rounds and reports the sample standard error. Generate the planned panel with:
+The 570-task panel takes the first ten IDs per subject ordered by SHA-256 of `mmlu-parity-panel-v1/<task ID>`. The three rounds scored 441, 443 and 447 correct on the original side and 443, 450 and 450 on Harbor. Each round uses all 570 tasks. Generate the frozen panel with:
 
 ```bash
 uv run --project src/mmlu --locked mmlu --source "$MMLU_SOURCE" --split parity \

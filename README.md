@@ -1,5 +1,7 @@
 # Harbor Benchmark Adapters
 
+[December 2026 parity evidence](https://github.com/stein-wang0226/harbor-benchmark-adapters-source/tree/parity-20261219) · [GSM8K, 1,319 pairs](src/gsm8k/REPRODUCE.md) · [MMLU, 1,710 pairs](src/mmlu/REPRODUCE.md). The earlier release tags retain the original datasets and reports.
+
 ## GSM8K
 
 GSM8K v0.2.0 converts all 7,473 train and 1,319 test examples from the pinned OpenAI release to native Harbor tasks. Both splits include a source manifest and a Harbor Registry dataset manifest. [Download the v0.2.0 archives and acceptance results](https://huggingface.co/datasets/steinwang/gsm8k-harbor/tree/v0.2.0) · [24-task v0.1.0 preview](https://github.com/stein-wang0226/harbor-benchmark-adapters-source/releases/tag/v0.1.0)

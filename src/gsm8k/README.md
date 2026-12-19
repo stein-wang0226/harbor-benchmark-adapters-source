@@ -1,5 +1,7 @@
 # GSM8K for Harbor
 
+[Reproduce the paired results](REPRODUCE.md) · `gsm8k-paired-chat@0.1.0` · [Evidence snapshot](https://github.com/stein-wang0226/harbor-benchmark-adapters-source/tree/parity-20261219/src/gsm8k)
+
 ## Overview
 
 Generate Harbor tasks from OpenAI's original GSM8K train and test splits with fixed source and image revisions.
@@ -39,7 +41,7 @@ From the repository root, run `harbor run -c src/gsm8k/run_gsm8k.yaml` against t
 
 ## Comparison with Original Benchmark
 
-Matched model runs are pending coordination with the Harbor maintainers. The native control suite compares identical submitted bytes with the pinned OpenAI scorer.
+The first paired test run scored 1,233/1,319 (93.48%) on the original side and 1,235/1,319 (93.63%) on Harbor. One run cannot estimate SEM. The native control suite compares identical submitted bytes with the pinned OpenAI scorer.
 
 ## Notes & Caveats
 
